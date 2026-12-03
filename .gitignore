@@ -49,8 +49,11 @@ po/*~
 # RStudio Connect folder
 rsconnect/
 
-# compiled code 
+# compiled code
 src/*.o
 src/*.so
 src/*.dll
 .Rproj.user
+
+# macOS
+.DS_Store
